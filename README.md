@@ -50,7 +50,7 @@ For inquiries, installations, or partnership opportunities:
 
 **Domitronics Smart Tech**  
 📞 WhatsApp: [+2348117858348] 
-📧 Email: [domitronics 55@gmail.com]
+📧 Email: [domitronics55@gmail.com]
 
 ---
 
